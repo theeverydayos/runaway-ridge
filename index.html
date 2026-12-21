@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runaway Ridge: a downhill chase for iPhone</title>
+<meta property="og:title" content="Runaway Ridge">
+<meta property="og:description" content="Ski, sled and slide down six mountains while a creature chases you.">
+<meta property="og:image" content="https://theeverydayos.github.io/runaway-ridge/img/share.jpg">
+<meta name="description" content="Ski, sled and slide down six mountains while a creature chases you.">
+<link rel="icon" href="img/icon-180.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<style>
+@font-face{font-family:"Baloo 2";font-weight:400 800;font-display:swap;src:url(img/baloo2.woff2) format("woff2")}
+*{box-sizing:border-box}
+body{margin:0;color:#18233a;background:#f3f7fc;font:500 19px/1.55 "Baloo 2","Trebuchet MS",sans-serif}
+img,video{display:block;max-width:100%;height:auto}
+a{color:#1d4e89}
+a:focus-visible,video:focus-visible{outline:3px solid #ff6b2c;outline-offset:3px}
+h1,h2,h3{line-height:1.1;font-weight:800;text-wrap:balance}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+footer{background:#0d1b30;color:#c9d6e6;padding:32px 0;font-size:17px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px}
+footer a{color:#fff;padding:8px 0}
+footer span{padding:8px 0;margin-right:auto}
+.hero{background:linear-gradient(#2f6fc0,#a9cbee);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:64px}
+.mark{margin:0;color:#fff;font-size:clamp(68px,11vw,138px);line-height:.84;letter-spacing:-.02em;text-shadow:0 5px 0 #ff6b2c,0 10px 0 #1d4e89}
+.mark span{display:block}.mark span+span{margin-left:.34em}
+.hero p{font-size:24px;line-height:1.35;font-weight:600;max-width:23em;margin:44px 0 26px;color:#0d1b30}
+.get{display:inline-block;background:#ff6b2c;color:#1a0f08;font-weight:800;font-size:22px;padding:13px 26px;border-radius:16px;box-shadow:0 5px 0 rgba(13,27,48,.35);text-decoration:none}
+.soon{background:#0d1b30;color:#fff;box-shadow:none}
+.hero video{width:100%;max-width:310px;margin:0 auto;border:8px solid #0d1b30;border-radius:40px;background:#0d1b30}
+.runs{padding:72px 0 40px}
+.runs h2,.more h2{font-size:clamp(34px,5vw,52px);margin:0 0 28px}
+.runs ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:30px 24px}
+.runs img{width:100%;border-radius:22px;border:4px solid #18233a}
+.runs h3{font-size:24px;margin:14px 0 2px}.runs p{margin:0}
+.more{padding:40px 0 80px}
+.more dl{margin:0;border-top:3px solid #18233a}
+.more dl div{display:grid;grid-template-columns:240px 1fr;gap:4px 24px;padding:16px 0;border-bottom:1px solid #b9c8dc}
+.more dt{font-weight:800;font-size:23px;line-height:1.25}.more dd{margin:0}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:40px;gap:44px}.hero p{font-size:21px;margin:38px 0 22px}.runs{padding-top:52px}.runs ul{grid-template-columns:1fr 1fr;gap:24px 14px}.runs h3{font-size:20px}.runs p{font-size:17px;line-height:1.4}.more dl div{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero"><div class="wrap">
+<div>
+<h1 class="mark"><span>Runaway</span><span>Ridge</span></h1>
+<p>Something is waking up on the mountain. Ski, sled and slide your way down before it catches you.</p>
+<span class="get soon">Coming soon to iPhone</span>
+</div>
+<video controls playsinline preload="none" poster="img/trailer.jpg" width="540" height="1170" aria-label="Runaway Ridge trailer"><source src="img/trailer.mp4" type="video/mp4"></video>
+</div></section>
+<section class="runs"><div class="wrap">
+<h2>Six mountains, six creatures</h2>
+<ul>
+<li><img src="img/chase.jpg" alt="A rider chased down the Snowy Alpine Peak" width="640" height="528" loading="lazy"><h3>Snowy Alpine Peak</h3><p>Frostback winds up and charges. Get out of its line.</p></li>
+<li><img src="img/autumn.jpg" alt="A rider chased down the Autumn Forest" width="640" height="528" loading="lazy"><h3>Autumn Forest</h3><p>Old Bramble sends thorny vines across your path.</p></li>
+<li><img src="img/wyrm.jpg" alt="A rider chased down the Desert Dunes" width="640" height="528" loading="lazy"><h3>Desert Dunes</h3><p>The Dune Wyrm bursts out of the sand where you’re headed.</p></li>
+<li><img src="img/croc.jpg" alt="A rider chased down the Rainforest Slope" width="640" height="528" loading="lazy"><h3>Rainforest Slope</h3><p>Chomp leaps out of mudholes.</p></li>
+<li><img src="img/lava.jpg" alt="A rider chased down the Volcano" width="640" height="528" loading="lazy"><h3>Volcano</h3><p>Cinder spits pools of magma ahead of you.</p></li>
+<li><img src="img/owl.jpg" alt="A rider chased down the Arctic Ice Cave" width="640" height="528" loading="lazy"><h3>Arctic Ice Cave</h3><p>The Hush follows your shadow, then dives.</p></li>
+</ul>
+</div></section>
+<section class="more"><div class="wrap">
+<h2>Then it gets harder</h2>
+<dl>
+<div><dt>Night Runs</dt><dd>The same mountains in the dark, with only your headlamp.</dd></div>
+<div><dt>Storm Runs</dt><dd>Blizzards, sandstorms and falling embers, once you’ve cleared all six.</dd></div>
+<div><dt>The Summit</dt><dd>One long descent through every habitat, with each creature taking a turn.</dd></div>
+<div><dt>Endless and daily</dt><dd>Ride until something catches you, or try a new course every day.</dd></div>
+</dl>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Jacob Steward</span><a href="index.html">Home</a><a href="support.html">Help and support</a><a href="privacy.html">Privacy policy</a></div></footer>
+</body>
+</html>
